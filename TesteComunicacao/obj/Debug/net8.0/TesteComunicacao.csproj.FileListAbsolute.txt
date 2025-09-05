@@ -1,0 +1,14 @@
+/home/ubuntu/TesteComunicacao/bin/Debug/net8.0/TesteComunicacao
+/home/ubuntu/TesteComunicacao/bin/Debug/net8.0/TesteComunicacao.deps.json
+/home/ubuntu/TesteComunicacao/bin/Debug/net8.0/TesteComunicacao.runtimeconfig.json
+/home/ubuntu/TesteComunicacao/bin/Debug/net8.0/TesteComunicacao.dll
+/home/ubuntu/TesteComunicacao/bin/Debug/net8.0/TesteComunicacao.pdb
+/home/ubuntu/TesteComunicacao/obj/Debug/net8.0/TesteComunicacao.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/TesteComunicacao/obj/Debug/net8.0/TesteComunicacao.AssemblyInfoInputs.cache
+/home/ubuntu/TesteComunicacao/obj/Debug/net8.0/TesteComunicacao.AssemblyInfo.cs
+/home/ubuntu/TesteComunicacao/obj/Debug/net8.0/TesteComunicacao.csproj.CoreCompileInputs.cache
+/home/ubuntu/TesteComunicacao/obj/Debug/net8.0/TesteComunicacao.dll
+/home/ubuntu/TesteComunicacao/obj/Debug/net8.0/refint/TesteComunicacao.dll
+/home/ubuntu/TesteComunicacao/obj/Debug/net8.0/TesteComunicacao.pdb
+/home/ubuntu/TesteComunicacao/obj/Debug/net8.0/TesteComunicacao.genruntimeconfig.cache
+/home/ubuntu/TesteComunicacao/obj/Debug/net8.0/ref/TesteComunicacao.dll
